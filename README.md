@@ -3,8 +3,6 @@
 Author: Loay Abdelgayed - ID 220469
 Built for the CSE381 Computer Vision capstone, Project 17 of 18, Tier 3
 
-**Author: Loay Abdelgayed - ID 220469**
-
 ![Pipeline: input frame, density map, per-sector classes](docs/pipeline.png)
 
 This project estimates how many people are in a frame of a crowded walkway and how
