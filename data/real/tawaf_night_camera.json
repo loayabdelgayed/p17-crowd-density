@@ -1,0 +1,12 @@
+{
+  "name": "Masjid al-Haram, mataf (Tawaf crowd), hand-calibrated",
+  "width": 1600,
+  "height": 1025,
+  "horizon_frac": 0.43,
+  "ppm_near": 31.0,
+  "ppm_far": 12.5,
+  "ppm_gamma": 1.0,
+  "band_top_frac": 0.10,
+  "band_bottom_pad": 25,
+  "calibration_note": "Hand-calibrated on this photograph: the horizon is put at the far edge of the mataf floor, and the two scale anchors come from measuring standing pilgrims in the near band (about 53 px tall at the bottom of the crowd, so about 31 px/m for a 1.70 m person) and in the far band (about 21 px tall, about 12.5 px/m). Expect 20-30 percent error on the absolute scale; the relative comparison between sectors is much less sensitive to it."
+}

@@ -1,0 +1,10 @@
+{
+  "image": "data/real/tawaf_night.jpg",
+  "note": "Four patches hand-counted by the author on the real photograph, used to fit the texture-to-people mapping. Patch boxes are x, y, width, height in pixels of the 1600x1025 image. The counts are visual counts of visible people in a low-resolution night photograph: treat each as +/- 30 percent, which is why the fitted densities are estimates and not ground truth.",
+  "patches": [
+    {"name": "A", "box": [300, 700, 140, 100], "count": 22},
+    {"name": "B", "box": [520, 800, 140, 100], "count": 11},
+    {"name": "C", "box": [760, 660, 140, 100], "count": 16},
+    {"name": "D", "box": [980, 560, 140, 100], "count": 44}
+  ]
+}
